@@ -1,0 +1,16 @@
+/* Reset and base */
+*, *::before, *::after { box-sizing: border-box; }
+html, body, #root { height: 100%; width: 100%; margin: 0; padding: 0; }
+body { font-family: 'Roboto', Arial, sans-serif; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+
+/* Media images */
+img { max-width: 100%; height: auto; display: block; }
+
+/* Links */
+a { text-decoration: none; color: inherit; }
+
+/* Container */
+.container { padding-left: 1rem; padding-right: 1rem; margin: 0 auto; max-width: 1200px; width: 100%; }
+
+/* Layout helpers */
+main { flex: 1; width: 100%; }
